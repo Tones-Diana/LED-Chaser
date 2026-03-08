@@ -27,13 +27,13 @@ module top_tb();
     #20 start = 0; // Luăm degetul de pe start
     
     // 3. Lăsăm să ruleze puțin (să vedem LED-ul învârtindu-se)
-    // Dacă ai pus limita de 149_999, pune un timp mai mare aici:
+   
     #1000000; 
 
-    // 4. Testăm oprirea elegantă (la final de tură)
+    // 4. Testăm oprirea (la final de tură)
     stop_at_end = 1;
     
-    // 5. Așteptăm să vedem cumReached_end_of_lap îl oprește automat
+    // 5. Așteptăm să vedem cum Reached_end_of_lap îl oprește automat
     
     #15000000;
     $display("Test finalizat!");
